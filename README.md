@@ -1,6 +1,6 @@
 # Quantum Information Science 2025/26
 
-This is the github repository for the QIS course 2025/26 at TU Darmstadt. <br>
+This is the github repository for the QIS course 2026/27 at TU Darmstadt. <br>
 Code relevant to the course will be uploaded and maintained here.
 
 ## Distillation Protocols
@@ -16,9 +16,9 @@ Should work with any Mathematica installation out of the box.
 Matlab will automatically open an installation dialogue in case of missing dependencies.
 
 #### Jupyter version
-The only dependency is `sympy`. It can be installed by typing in a terminal:
+The only dependencies are `sympy` and `matplotlib`. It can be installed by typing in a terminal:
 ```
-pip install sympy
+pip install sympy, matplotlib
 ```
 Or, using the requirements.txt file with:
 ```
