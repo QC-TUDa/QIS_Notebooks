@@ -1,4 +1,4 @@
-# Quantum Information Science 2025/26
+# Quantum Information Science 2026/27
 
 This is the github repository for the QIS course 2026/27 at TU Darmstadt. <br>
 Code relevant to the course will be uploaded and maintained here.
